@@ -14,3 +14,5 @@ render_*tmp*.mjs
 stills_tmp.mjs
 banner_tmp.mjs
 cof_tmp.mjs
+sd_tmp.mjs
+public/sd/
