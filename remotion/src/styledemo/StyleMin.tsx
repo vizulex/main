@@ -38,7 +38,7 @@ const clampI = {extrapolateLeft: "clamp", extrapolateRight: "clamp"} as const;
 const ease = (f: number, a: number, b: number) => interpolate(f, [a, b], [0, 1], {...clampI, easing: Easing.out(Easing.cubic)});
 const nb = (s: string) => s.replace(/(^|\s)(в|во|с|со|к|ко|и|а|о|об|у|на|за|по|из|от|до|не|но|ни|что|как|я|ты|он|это)\s/gi, (m, a, w) => `${a}${w}\u00A0`);
 const head = (size = HEAD): React.CSSProperties => ({fontFamily: IN, fontWeight: 800, fontSize: size, lineHeight: 0.98, letterSpacing: "-0.045em", textWrap: "balance" as any});
-const small = (size = CAP, wt = 600): React.CSSProperties => ({fontFamily: IN, fontWeight: wt, fontSize: size, lineHeight: 1.3, letterSpacing: "-0.03em", textWrap: "balance" as any});
+const small = (size = CAP, wt = 600): React.CSSProperties => ({fontFamily: IN, fontWeight: wt, fontSize: size, lineHeight: 1.3, letterSpacing: "-0.045em", textWrap: "balance" as any});
 const inSafe: React.CSSProperties = {position: "absolute", left: SAFE.l, width: SAFE.r - SAFE.l, textAlign: "center"};
 
 const curIdx = (t: number) => CAPS.findIndex((c) => t >= c.s && t < c.e);
