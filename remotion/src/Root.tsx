@@ -4,6 +4,7 @@ import {Coffee} from "./coffee/Coffee";
 import {Notebook} from "./notebook/Notebook";
 import {StyleDemo, DEMO_LEN} from "./styledemo/StyleDemo";
 import {StyleMin, MIN_LEN} from "./styledemo/StyleMin";
+import {StyleH, H_LEN} from "./styledemo/StyleH";
 import { Hello } from "./Hello";
 import { Intro } from "./intro/Intro";
 import { Episode } from "./episode/Episode";
@@ -44,6 +45,7 @@ export const Root = () => (
     <Composition id="NotebookReel" component={Notebook} durationInFrames={2980} fps={30} width={1080} height={1920} />
     {/* Стиль-меню: примеры монтажных приёмов на видео «5 хобби», исходники public/sd (не в git) */}
     <Composition id="StyleMin" component={StyleMin} durationInFrames={MIN_LEN} fps={30} width={1080} height={1920} defaultProps={{kind: "V1", t0: 4.9}} />
+    <Composition id="StyleH" component={StyleH} durationInFrames={H_LEN} fps={30} width={1080} height={1920} defaultProps={{kind: "R1", t0: 17.6}} />
       <Composition id="StyleDemo" component={StyleDemo} durationInFrames={DEMO_LEN} fps={30} width={1080} height={1920} defaultProps={{kind: "R1", t0: 4.9}} />
   </>
 );
